@@ -1,0 +1,16 @@
+{
+  "name": "getting-started",
+  "version": "1.0.0",
+  "description": "This example compares GPT-6 Sol and GPT-6 Luna on two translation tasks.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "promptfoo": "^0.126.0"
+  }
+}

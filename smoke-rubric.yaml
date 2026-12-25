@@ -1,0 +1,22 @@
+prompts:
+  - "Как тебя зовут и что ты умеешь? Ответь двумя предложениями."
+providers:
+  - id: openai:chat:mistralai/mistral-small-3.2-24b-instruct
+    label: mistral-small
+    config:
+      apiBaseUrl: https://openrouter.ai/api/v1
+      apiKey: ${OPENROUTER_API_KEY}
+      max_tokens: 1024
+      temperature: 0
+  - id: openai:chat:meta-llama/llama-3.3-70b-instruct
+    label: llama-3.3-70b
+    config:
+      apiBaseUrl: https://openrouter.ai/api/v1
+      apiKey: ${OPENROUTER_API_KEY}
+      max_tokens: 1024
+      temperature: 0
+tests:
+  - vars: {}
+    assert:
+      - type: javascript
+        value: "output.length > 20"
