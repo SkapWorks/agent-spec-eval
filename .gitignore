@@ -1,0 +1,8 @@
+node_modules/
+.env
+results/
+*.log
+promptfooconfig.local.yaml
+promptfooconfig.prod.yaml
+promptfooconfig.h.yaml
+smoke-rubric.local.yaml
